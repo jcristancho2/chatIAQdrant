@@ -1,0 +1,64 @@
+{
+  "documents": [
+    {
+      "id": 1,
+      "title": "¿Qué es Campuslands?",
+      "content": "Campuslands es una plataforma de educación online que ofrece cursos de programación, desarrollo web, y tecnología. Nuestro objetivo es capacitar a estudiantes para convertirse en profesionales del desarrollo de software.",
+      "category": "general"
+    },
+    {
+      "id": 2,
+      "title": "Cursos disponibles",
+      "content": "Ofrecemos cursos en Python, JavaScript, React, Angular, Node.js, SQL, MongoDB, y más. Cada curso incluye video lecciones, ejercicios prácticos, y proyectos de aplicación real.",
+      "category": "cursos"
+    },
+    {
+      "id": 3,
+      "title": "¿Cómo empezar?",
+      "content": "Para empezar, crea una cuenta en Campuslands, elige un curso que te interese, y comienza a aprender. Tenemos instrucciones paso a paso para cada curso. Nuestro equipo de soporte está disponible 24/7.",
+      "category": "inicio"
+    },
+    {
+      "id": 4,
+      "title": "Python para principiantes",
+      "content": "Python es un lenguaje de programación versátil y fácil de aprender. Es perfecto para principiantes y se usa en aplicaciones de ciencia de datos, web development, y scripting. En nuestro curso aprenderás variables, funciones, loops, y programación orientada a objetos.",
+      "category": "cursos"
+    },
+    {
+      "id": 5,
+      "title": "JavaScript y desarrollo web",
+      "content": "JavaScript es el lenguaje de la web. Aprenderás a crear sitios web interactivos, manipular el DOM, y trabajar con APIs. También cubrimos React para desarrollo de aplicaciones web modernas.",
+      "category": "cursos"
+    },
+    {
+      "id": 6,
+      "title": "Certificaciones",
+      "content": "Al completar nuestros cursos, recibes un certificado verificable que puedes compartir en LinkedIn y otros perfiles profesionales. Nuestros certificados son reconocidos por la industria.",
+      "category": "certificaciones"
+    },
+    {
+      "id": 7,
+      "title": "Comunidad de Campuslands",
+      "content": "Únete a nuestra comunidad de más de 50,000 estudiantes. Intercambia ideas, pide ayuda, y colabora con otros estudiantes. Tenemos foros, canales de Discord, y reuniones semanales.",
+      "category": "comunidad"
+    },
+    {
+      "id": 8,
+      "title": "Proyectos prácticos",
+      "content": "Cada estudiante completa proyectos prácticos reales. Desde construir un blog personal, una tienda online, un sistema de gestión de tareas, hasta aplicaciones más complejas. Los proyectos son lo más importante para aprender.",
+      "category": "proyectos"
+    },
+    {
+      "id": 9,
+      "title": "Precios y planes",
+      "content": "Ofrecemos diferentes planes: Gratuito (acceso limitado), Pro ($9.99/mes), y Empresarial (contacta ventas). Todos los planes incluyen acceso a cursos, certificados, y soporte.",
+      "category": "precios"
+    },
+    {
+      "id": 10,
+      "title": "Preguntas frecuentes",
+      "content": "¿Cuánto tiempo duran los cursos? Entre 4 a 12 semanas. ¿Necesito experiencia previa? No, nuestros cursos son para todos los niveles. ¿Hay garantía de satisfacción? Sí, 30 días de garantía.",
+      "category": "faq"
+    }
+  ]
+}
